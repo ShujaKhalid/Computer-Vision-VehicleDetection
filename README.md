@@ -1,13 +1,6 @@
-# Vehicle Detection Project
+# Vehicle detection with HOG and a linear SVM
 
-The goals / steps of this project are the following:
-
-* Perform a Histogram of Oriented Gradients (HOG) feature extraction on a labeled training set of images and train a classifier Linear SVM classifier
-* Optionally, you can also apply a color transform and append binned color features, as well as histograms of color, to your HOG feature vector. 
-* Note: for those first two steps don't forget to normalize your features and randomize a selection for training and testing.
-* Implement a sliding-window technique and use your trained classifier to search for vehicles in images.
-* Run your pipeline on a video stream (start with the test_video.mp4 and later implement on full project_video.mp4) and create a heat map of recurring detections frame by frame to reject outliers and follow detected vehicles.
-* Estimate a bounding box for vehicles detected.
+[The detection notebook](main_final.ipynb) searches road images with sliding windows and combines overlapping detections across video frames. Browse the [intermediate results](results/) or watch the [processed drive](final_project_video.mp4).
 
 [//]: # (Image References)
 [image1a]: ./results/cars.PNG
@@ -80,4 +73,4 @@ Here's an example result showing the heatmap from a series of frames of video, t
 
 ### Discussion/Reflection
 
-The techniques used in this project are acceptable for a beginner project ot introduce them to basic concepts. The algorithm as it stands currently, does not work as well as hoped for edge cases and is very naive in many regards. If I were to extend this project and spend some more time on it, I would figure out a way to use instance segmentation to identify the vehicles. I believe that method is more robust and despite its high computational cost, would yield incredibly accurate results and be able to identify most of the objects in the frames. 
+The techniques used in this project are acceptable for a beginner project ot introduce them to basic concepts. The algorithm as it stands currently, does not work as well as hoped for edge cases and is very naive in many regards. If I were to extend this project and spend some more time on it, I would figure out a way to use instance segmentation to identify the vehicles. I believe that method is more robust and despite its high computational cost, would yield incredibly accurate results and be able to identify most of the objects in the frames.
